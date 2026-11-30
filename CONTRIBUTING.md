@@ -64,6 +64,13 @@ Update: [C/binary_search.c, hello_world.c ; C++/README.md]
 - Use bullet points instead of long paragraphs when more detail is needed.
 - Mention relevant tests or validation in the commit body.
 
+## Naming Rules
+
+- For file naming, use the rules per directory basis given below.
+- Use **PascalCase** for naming directories (e.g., `JavaScript`).
+- Use **SCREAMING_SNAKE_CASE** for naming documentation files like `README.md` or `LICENSE`.
+- For files with default names like `.gitignore`, use the preferred file name required by the format.
+
 ## C and C++
 
 ### Naming Convention
